@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SDG47 - OBS Studio Live Szene</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="Img Ordner/Website Icon Ordner/Logo Overlay 1.1.png"
+    />
+    <link rel="stylesheet" href="obs-live-scene.css" />
+    <script
+      type="text/javascript"
+      src="https://unpkg.com/@streamerbot/client/dist/streamerbot-client.js"
+    ></script>
+    <script defer src="obs-live-scene.js"></script>
+  </head>
+  <body>
+    <div id="obsOverlayFollowContainerId" class="obs-overlay-follow-container">
+      <video
+        width="520"
+        height="102"
+        id="obsOverlayFollowVideoId"
+        src="Video Ordner/Iridos-overlay-latestfollower2.webm"
+        class="obs-overlay-follow-video"
+        loading="eager"
+        autoplay
+        muted
+        loop
+      ></video>
+    </div>
+    <div id="obsOverlaySubContainerId" class="obs-overlay-sub-contianer">
+      <video
+        width="519"
+        height="102"
+        id="obsOverlaySubVideoId"
+        src="Video Ordner/Iridos-overlay-latestsubscriber2.webm"
+        class="obs-overlay-sub-video"
+        loading="eager"
+        autoplay
+        muted
+        loop
+      ></video>
+    </div>
+    <div id="obsOverlayDonateContainerId" class="obs-overlay-donate-container">
+      <video
+        width="519"
+        height="103"
+        id="obsOverlayDonateVideoId"
+        src="Video Ordner/Iridos-overlay-latestdonation2.webm"
+        class="obs-overlay-donate-video"
+        loading="eager"
+        autoplay
+        muted
+        loop
+      ></video>
+    </div>
+    <div id="lastFollowNameContainerId" class="last-follow-name-container">
+      <span id="lastFollowNameSpanId" class="last-follow-name-span">
+        Letzer Follower
+      </span>
+    </div>
+    <div id="lastSubNameContianerId" class="last-sub-name-container">
+      <span id="lastSubNameSpanId" class="last-sub-name-span">
+        Letzer Sub
+      </span>
+    </div>
+    <div id="lastDonationNameContainerId" class="last-donation-name-container">
+      <span id="lastDonationNameSpanId" class="last-donation-name-span">
+        Letzter Donations
+      </span>
+    </div>
+  </body>
+</html>
